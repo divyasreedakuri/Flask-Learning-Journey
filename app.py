@@ -1,12 +1,11 @@
-from flask import Flask
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Welcome to my first Python web application!"
+    return render_template("home.html")
 
 @app.route("/about")
 def about():
-    return "My name is Divya. I am learning Flask!"
-
+    return render_template("about.html")
