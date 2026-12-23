@@ -1,55 +1,56 @@
-# Flask Learning Journey 🚀
+# # Flask Learning Journey 🚀
 
-## About This Repository
+A hands-on record of my progress learning Python web development with Flask.
 
-Hi! I'm Divya Sree, a Computer Science graduate
-learning Python web development using Flask.
+## About
 
-This repository documents my hands-on learning
-journey and daily coding progress.
+Hi, I’m Dakuri Divya Sree, a Computer Science graduate developing my Python web development skills through practical exercises. I am building this Flask application step by step and documenting what I learn.
 
-## Technologies Used
+## Current Features
+
+- Homepage (`/`) and About page (`/about`)
+- HTML templates using Flask's `render_template()`
+- Navigation links between pages
+- A shared CSS stylesheet for colors, typography, spacing, and styled links
+
+## Technologies
 
 - Python 3.13
 - Flask
-- Git
-- GitHub
+- HTML and CSS
+- Git and GitHub
 - VS Code
 
-## Day 1: Flask Basics ✅
+## Getting Started (Windows PowerShell)
 
-### What I Learned
+From the project folder:
 
-- Created a Python virtual environment
-- Installed Flask
-- Created my first Flask application
-- Learned about Flask routing
-- Created a homepage
-- Created an About page
-- Ran the application in a web browser
+1. Create a virtual environment: `py -3.13 -m venv .venv`
+2. Install Flask: `.\.venv\Scripts\python.exe -m pip install Flask`
+3. Run the app: `.\.venv\Scripts\python.exe -m flask --app app run`
+4. Visit `http://127.0.0.1:5000/` and `http://127.0.0.1:5000/about`
 
-## How to Run the Project
+## Learning Progress
 
-1. Create a Python virtual environment.
-2. Install Flask.
-3. Run the Flask application.
-4. Open http://127.0.0.1:5000 in your browser.
+- [x] Set up a Flask project and virtual environment
+- [x] Create Home and About routes
+- [x] Connect routes to HTML templates
+- [x] Add navigation links
+- [x] Style the webpages with CSS
+- [x] Debug a missing CSS file (404 error)
+- [ ] Build HTML forms and process user input
+- [ ] Connect Flask to MySQL
+- [ ] Develop CRUD functionality through the browser
+- [ ] Learn REST API development and testing
 
-## Upcoming Learning Goals
+## Progress Log
 
--  HTML templates
--  CSS styling
--  Forms in Flask
--  MySQL database integration
--  CRUD operations
--  REST APIs
+**Milestone 1:** Created the Flask application, routes, and GitHub repository.
 
-## My Goal
+**Milestone 2:** Added HTML templates, navigation, and updated CSS styling. Practiced debugging a missing static file.
 
-To become a skilled Python Developer by building
-real-world applications and improving my
-programming skills through consistent practice.
+I will continue updating this repository as I learn and build new features.
 
 ## Author
 
-Dakuri Divya Sree
+**Dakuri Divya Sree**
